@@ -1,1 +1,1 @@
-{"messages": [{"id": "msproject-pipeline-check-20261225", "title": "Message check", "body": "This is a check that messages reach Microsoft Project MCP. Nothing to do.", "category": "maintenance", "priority": "low", "publication": "2026-12-24T00:00:00Z", "expiration": "2026-12-26T00:00:00Z", "versions": ["0.1.0"]}]}
+{"messages": []}
